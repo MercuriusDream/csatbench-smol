@@ -43,6 +43,10 @@ Under the sizes the chart names devices with that much memory: Galaxy Watch8 2 G
 
 The exam's text and figures are the work of KICE (한국교육과정평가원) and are not in this repository. Neither are the models' replies, which quote them. The papers and answer keys are published at [suneung.re.kr](https://www.suneung.re.kr/).
 
+## Data
+
+The publication-safe benchmark outputs are a separate dataset: [MercuriusDream/csatbench_smol on Hugging Face](https://huggingface.co/datasets/MercuriusDream/csatbench_smol) ([source](https://github.com/MercuriusDream/csatbench_smol)). It contains 600 model-paper score rows, 897 compact question-metadata rows, and 13,052 per-question grading rows. It does not contain KICE question text or figures, raw model replies, admissions ladders, or institute conversion tables.
+
 ## The site
 
 The page is React and plain CSS, built with Bun. It follows the design of [mercuriusdream.com](https://mercuriusdream.com/) and is one of its sibling sites.
