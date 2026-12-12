@@ -7,6 +7,7 @@ export const HOME = 'https://mercuriusdream.com/';
 export const REPO = 'https://github.com/MercuriusDream/csatbench-smol';
 export const HARNESS = 'https://github.com/hehee9/CSAT-benchmark';
 export const DATASET = 'https://huggingface.co/datasets/MercuriusDream/csatbench_smol';
+export const COLLECTION = 'https://huggingface.co/collections/MercuriusDream/csat-benchmark-smol-6b1dc63e98d9f84219c06447';
 
 // The build that many rows share is written once, under the table, and marked on its rows.
 export const STARRED = 'QAT 4-bit';
@@ -64,6 +65,7 @@ export const TEXT = {
     method: ['Method', 'GitHub'],
     harness: ['CSAT-benchmark', 'the harness'],
     dataset: ['Dataset', 'Hugging Face'],
+    collection: ['Collection', 'Hugging Face'],
     other: '한국어',
     // Said, not shown.
     skip: 'Skip to content',
@@ -126,6 +128,7 @@ export const TEXT = {
     method: ['방법', 'GitHub'],
     harness: ['CSAT-benchmark', '평가 도구'],
     dataset: ['데이터셋', 'Hugging Face'],
+    collection: ['컬렉션', 'Hugging Face'],
     other: 'English',
     skip: '본문으로 건너뛰기',
     back: '홈으로',
@@ -213,6 +216,7 @@ export const LINKS = [
   { key: 'method', href: REPO },
   { key: 'harness', href: HARNESS },
   { key: 'dataset', href: DATASET },
+  { key: 'collection', href: COLLECTION },
 ];
 
 export { BOARD, FAMILIES, FULL, PAPERS, SUBJECTS, UPDATED };
